@@ -1,0 +1,251 @@
+.container{
+    width: 250px;
+    height: 150px;
+    margin: 50px auto;
+    
+    
+    /* Adicionar profundidade */
+    perspective: 500px;
+}
+.rotacao{
+    width: 100%;
+    height: 100%;
+    position: relative;
+display: flex;
+    /* mantém a perspectiva 3d nos filhos */
+    transform-style: preserve-3d;
+
+    /* animação suave */
+    transition: all 1s ease-in-out;
+}
+.container:hover .rotacao{
+    transform: rotateY(180deg) scale(1) translateY(1px);
+    
+}
+.frente, .verso{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* esconde a face de trás ao virar */
+    backface-visibility: hidden;
+
+    padding: 5px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+.frente{
+    background-color: #3498db;
+    z-index: 2;
+}
+.verso{
+    background-image: url('https://www.paineirascorcovado.com.br/wp-content/uploads/elementor/thumbs/CristoRedentor2-oyzigktfdsprdoxdbhdrwm5vfd2wk05daondeyc7qm.png');
+background-size: 100% 100%;
+
+    transform: rotateY(180deg);
+}
+
+.container1{
+    width: 250px;
+    height: 150px;
+    margin: 50px auto;
+    
+    
+    /* Adicionar profundidade */
+    perspective: 500px;
+}
+.rotacao1{
+    width: 100%;
+    height: 100%;
+    position: relative;
+display: flex;
+    /* mantém a perspectiva 3d nos filhos */
+    transform-style: preserve-3d;
+
+    /* animação suave */
+    transition: all 1s ease-in-out;
+}
+.container1:hover .rotacao1{
+    transform: rotateY(180deg) scale(1) translateY(1px);
+    
+}
+.frente1, .verso1{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* esconde a face de trás ao virar */
+    backface-visibility: hidden;
+
+    padding: 5px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+.frente1{
+    background-color: #3498db;
+    z-index: 2;
+}
+.verso1{
+    background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfRJr0fVUUe4DllVqDaFOREFB_Q2PyITU6hw&s');
+background-size: 100% 100%;
+
+    transform: rotateY(180deg);
+}
+.container2{
+    width: 250px;
+    height: 150px;
+    margin: 50px auto;
+    
+    
+    /* Adicionar profundidade */
+    perspective: 500px;
+}
+.rotacao2{
+    width: 100%;
+    height: 100%;
+    position: relative;
+display: flex;
+    /* mantém a perspectiva 3d nos filhos */
+    transform-style: preserve-3d;
+
+    /* animação suave */
+    transition: all 1s ease-in-out;
+}
+.container2:hover .rotacao2{
+    transform: rotateY(180deg) scale(1) translateY(1px);
+    
+}
+.frente2, .verso2{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* esconde a face de trás ao virar */
+    backface-visibility: hidden;
+
+    padding: 5px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+.frente2{
+    background-color: #3498db;
+    z-index: 2;
+}
+.verso2{
+    background-image: url('https://chichenitza7.com/wp-content/uploads/2023/05/le-meilleur-Chichen-Itza-Classique-Tour.webp');
+background-size: 100% 100%;
+
+    transform: rotateY(180deg);
+}
+.container3{
+    width: 250px;
+    height: 150px;
+    margin: 50px auto;
+    
+    
+    /* Adicionar profundidade */
+    perspective: 500px;
+}
+.rotacao3{
+    width: 100%;
+    height: 100%;
+    position: relative;
+display: flex;
+    /* mantém a perspectiva 3d nos filhos */
+    transform-style: preserve-3d;
+
+    /* animação suave */
+    transition: all 1s ease-in-out;
+}
+.container3:hover .rotacao3{
+    transform: rotateY(180deg) scale(1) translateY(1px);
+    
+}
+.frente3, .verso3{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* esconde a face de trás ao virar */
+    backface-visibility: hidden;
+
+    padding: 5px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+.frente3{
+    background-color: #3498db;
+    z-index: 2;
+}
+.verso3{
+    background-image: url('https://dicasdaitalia.com.br/wp-content/uploads/sites/11/2019/12/coliseu-roma.jpg');
+background-size: 100% 100%;
+
+    transform: rotateY(180deg);
+}
+.container4{
+    width: 250px;
+    height: 150px;
+    margin: 50px auto;
+    
+    
+    /* Adicionar profundidade */
+    perspective: 500px;
+}
+.rotacao4{
+    width: 100%;
+    height: 100%;
+    position: relative;
+display: flex;
+    /* mantém a perspectiva 3d nos filhos */
+    transform-style: preserve-3d;
+
+    /* animação suave */
+    transition: all 1s ease-in-out;
+}
+.container4:hover .rotacao4{
+    transform: rotateY(180deg) scale(1) translateY(1px);
+    
+}
+.frente4, .verso4{
+    width: 100%;
+    height: 100%;
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    /* esconde a face de trás ao virar */
+    backface-visibility: hidden;
+
+    padding: 5px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+.frente4{
+    background-color: #3498db;
+    z-index: 2;
+}
+.verso4{
+    background-image: url('');
+background-size: 100% 100%;
+
+    transform: rotateY(180deg);
+}
